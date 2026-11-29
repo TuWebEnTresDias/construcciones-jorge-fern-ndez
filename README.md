@@ -1,6 +1,6 @@
 # JBG Construcción
 
-Sitio de presentación para Construcciones Jorge Fernández, basado en la demo `demo-albanil` y adaptado a los servicios, identidad gráfica y zonas confirmadas por el cliente.
+Sitio de presentación para JBG Construcción, de Jorge Luis Fernández. Basado en la demo `demo-albanil` y adaptado a los servicios, identidad gráfica y zonas confirmadas por el cliente.
 
 ## Publicación
 
@@ -8,8 +8,8 @@ GitHub Pages está configurado para publicar la rama `main` desde la raíz del r
 
 ## Imágenes
 
-- `images/jbg-construccion-flyer.jpg`: flyer enviado por el negocio; se muestra como pieza de identidad y no como portfolio fotográfico.
-- `images/bricklayer-reference.webp`: derivado optimizado de “Bricklayer J4”, foto ilustrativa de Jamain, Wikimedia Commons, licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Fuente: https://commons.wikimedia.org/wiki/File:Bricklayer_J4.jpg. La imagen no representa una obra de JBG Construcción.
+- `images/jbg-construccion-flyer.jpg`: imagen enviada por Jorge y elegida por él para el perfil de JBG. También aporta el recorte `images/jbg-obra-compartida.webp` para la galería.
+- `images/jbg-albanileria.webp`, `images/jbg-refacciones.webp`, `images/jbg-pisos.webp` y `images/jbg-pintura.webp`: imágenes generadas y optimizadas en WebP para ilustrar servicios. La página las identifica como ilustrativas; no son registros de obras concretas de JBG.
 
 ## Desarrollo
 
